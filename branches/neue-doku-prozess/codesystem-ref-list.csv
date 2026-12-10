@@ -1,0 +1,3 @@
+URL,Version,Status,OIDs,Name,Title,Description,Used
+http://fhir.ufp/CodeSystem/species,null,draft,,Species of the United Federation of Planets,,"Species known to the United Federation of Planets","ValueSet/f9f758fa-16f9-4c5c-b64a-cd13961158ff"
+http://gefyra.info/training/CodeSystem/QuadrantCS,0.1.0,draft,,QuadrantCS,,"","ValueSet/QuadrantVS"
